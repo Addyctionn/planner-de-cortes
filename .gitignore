@@ -1,0 +1,13 @@
+# Datos personales y copias exportadas: NUNCA se suben al repositorio
+datos/
+*.json
+!escritorio/package.json
+*.bak
+*.xlsx
+*.csv
+*.rar
+*.zip
+
+# Motor y programa compilado de la version de escritorio
+escritorio/runtime/
+escritorio/PlannerDeCortes/

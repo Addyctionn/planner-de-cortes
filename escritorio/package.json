@@ -1,0 +1,8 @@
+{
+  "name": "planner-de-cortes",
+  "productName": "Planner de Cortes",
+  "version": "2.0.0",
+  "description": "Organizador de cortes de anime (portable, sin internet)",
+  "main": "main.js",
+  "private": true
+}
